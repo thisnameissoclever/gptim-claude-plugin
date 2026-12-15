@@ -1,26 +1,17 @@
 # GPTim for Claude
 
-Hosted GPTim plugin for ServiceNow development guidance, coding standards, and Server API reference.
+GPTim provides ServiceNow development guidance, ECMAScript 5 (ES5) coding standards, and verified server-side API reference tools for Claude.
 
-## What this repository contains
+## Capabilities
 
-- `.claude-plugin/plugin.json` and `.claude-plugin/marketplace.json`: Claude plugin and marketplace metadata.
-- `.mcp.json`: Remote Streamable HTTP Model Context Protocol (MCP) server configuration pointing to [https://gptim.snc.guru/mcp](https://gptim.snc.guru/mcp) (`readOnlyHint: true`, unauthenticated public access).
-- `skills/gptim/`: ServiceNow GPTim (`SN-GPTim`) skill instructions and Server API discovery guidance.
+- **ServiceNow coding standards and guidance:** Business Rule timing and recursion prevention, GlideRecord and GlideAggregate query efficiency, naming conventions, table and column design, Flow Designer, security checks, and Service Portal guidance.
+- **Server API reference:** Documented server-side ServiceNow classes, method signatures, and explicit global versus scoped application availability labels.
 
-## Hosted MCP tools
+## Included tools
 
-1. `search_guidance`: Hybrid semantic vector and full-text search across the ServiceNow Development Handbook (Chapters 1 through 18) and platform engineering lessons.
-2. `search_api_docs`: Signature lookup, global versus scoped application availability checks (`global_only`, `scoped_only`, `both`), and non-invention guardrails for ServiceNow server-side APIs.
-
-## Links
-
-- Service overview: [https://gptim.snc.guru/](https://gptim.snc.guru/)
-- MCP endpoint: [https://gptim.snc.guru/mcp](https://gptim.snc.guru/mcp)
-- Support: [https://gptim.snc.guru/support](https://gptim.snc.guru/support)
-- Privacy Policy: [https://gptim.snc.guru/privacy](https://gptim.snc.guru/privacy)
-- Terms of Service: [https://gptim.snc.guru/terms](https://gptim.snc.guru/terms)
+1. `search_guidance`: Read-only lookup over ServiceNow architecture rules, scripting standards, and platform behavior guidance.
+2. `search_api_docs`: Read-only lookup over documented ServiceNow server-side classes, method signatures, and scope rules.
 
 ## Copyright
 
-ServiceNow Development Handbook guidance and skill content are copyright (c) Tim Woodruff.
+GPTim guidance and skill content are copyright (c) Tim Woodruff.
