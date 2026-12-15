@@ -7,7 +7,6 @@ Hosted GPTim plugin for ServiceNow development guidance, coding standards, and S
 - `.claude-plugin/plugin.json` and `.claude-plugin/marketplace.json`: Claude plugin and marketplace metadata.
 - `.mcp.json`: Remote Streamable HTTP Model Context Protocol (MCP) server configuration pointing to [https://gptim.snc.guru/mcp](https://gptim.snc.guru/mcp) (`readOnlyHint: true`, unauthenticated public access).
 - `skills/gptim/`: ServiceNow GPTim (`SN-GPTim`) skill instructions and Server API discovery guidance.
-- `assets/gptim-icon.png`: Square `512x512` directory listing icon.
 
 ## Hosted MCP tools
 
