@@ -1,0 +1,15 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "gptim",
+  "description": "Hosted GPTim plugin for ServiceNow development guidance, coding standards, and Server API reference.",
+  "owner": {
+    "name": "Tim Woodruff"
+  },
+  "plugins": [
+    {
+      "name": "gptim",
+      "source": "./",
+      "description": "ServiceNow development expert (SN-GPTim) backed by the hosted GPTim MCP Server."
+    }
+  ]
+}
