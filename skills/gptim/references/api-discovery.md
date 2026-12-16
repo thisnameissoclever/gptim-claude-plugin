@@ -32,4 +32,4 @@ Treat enumerated names as discovery candidates rather than complete method lists
 
 ## Connect instance records to the answer
 
-GPTim Server searches its hosted ServiceNow knowledge and API reference corpora without connecting directly to your instance. When an instance address, table, and record `sys_id` are verified, link directly to `https://<instance>/<table>.do?sys_id=<sys_id>`, or generate links in server scripts with `GlideRecord.getLink()` (available in both global and scoped APIs).
+GPTim searches its hosted ServiceNow knowledge and API reference corpora without connecting directly to your instance. When an instance address, table, and record `sys_id` are verified, link directly to `https://<instance>/<table>.do?sys_id=<sys_id>`, or generate links in server scripts with `GlideRecord.getLink()` (available in both global and scoped APIs).

@@ -9,7 +9,7 @@
     {
       "name": "gptim",
       "source": "./",
-      "description": "ServiceNow development expert (SN-GPTim) backed by the hosted GPTim MCP Server."
+      "description": "ServiceNow GPTim (SN-GPTim) development guide backed by the hosted GPTim MCP server."
     }
   ]
 }
