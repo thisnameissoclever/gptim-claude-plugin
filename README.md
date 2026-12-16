@@ -1,10 +1,10 @@
 # GPTim for Claude
 
-GPTim provides ServiceNow development guidance, ECMAScript 5 (ES5) coding standards, and verified server-side API reference tools for Claude.
+GPTim provides ServiceNow development guidance, ECMAScript 5 (ES5) coding standards, and verified server-side Application Programming Interface (API) reference tools for Claude.
 
 ## How GPTim works
 
-GPTim performs read-only database search over Tim Woodruff's ServiceNow guidance and Server API reference corpus. Both `search_guidance` and `search_api_docs` query indexed reference passages using keyword and local vector matching and return plain text snippets to Claude. Claude writes every response directly from those retrieved passages, and user requests are never forwarded to another generative AI or language model.
+GPTim performs read-only database search over Tim Woodruff's ServiceNow guidance and Server API reference corpus. Both `search_guidance` and `search_api_docs` query indexed reference passages using keyword and local vector matching and return plain text snippets to Claude. Claude writes every response directly from those retrieved passages, and user requests are never forwarded to another generative artificial intelligence (AI) or language model.
 
 ## Capabilities
 

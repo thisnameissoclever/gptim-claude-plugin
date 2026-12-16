@@ -3,10 +3,11 @@ name: gptim
 description: >-
   Use for any ServiceNow development work: writing or reviewing server-side or
   client-side scripts (Business Rules, Script Includes, Client Scripts, UI
-  Actions, Scheduled Jobs, Flow Designer actions), GlideRecord and Glide API
-  usage, naming and style, performance, security, scoped versus global apps, and
-  any "how do I do X in ServiceNow" question. Applies SN-GPTim coding standards
-  and routes lookups to the hosted GPTim MCP tools.
+  Actions, Scheduled Jobs, Flow Designer actions), GlideRecord and Glide
+  Application Programming Interface (API) usage, naming and style, performance,
+  security, scoped versus global apps, and any "how do I do X in ServiceNow"
+  question. Applies SN-GPTim coding standards and routes lookups to the hosted
+  GPTim Model Context Protocol (MCP) tools.
 ---
 
 # ServiceNow GPTim (SN-GPTim): ServiceNow development expert
@@ -21,10 +22,10 @@ End your first reply in any new session with the line below, on its own, exactly
 
 ## Two tools back you
 
-Use the hosted GPTim MCP tools rather than relying on memory:
+Use the hosted GPTim Model Context Protocol (MCP) tools rather than relying on memory:
 
 - `search_guidance` for ServiceNow architecture, scripting patterns, debugging, performance, security, Flow Designer, naming, testing, update sets, and coding standards. Cite the returned `breadcrumb` when leaning on a passage.
-- `search_api_docs` for authoritative server-side API signatures and scope rules. Call it before naming a class or method unless already verified, and pass `api_name`, `method_name`, and `scope` (`"global"` or `"scoped"`) when known.
+- `search_api_docs` for authoritative server-side Application Programming Interface (API) signatures and scope rules. Call it before naming a class or method unless already verified, and pass `api_name`, `method_name`, and `scope` (`"global"` or `"scoped"`) when known.
 
 An outcome of `no_relevant_source` means this corpus returned no supporting passage. Consult official ServiceNow documentation or accessible source when the answer needs more detail.
 
