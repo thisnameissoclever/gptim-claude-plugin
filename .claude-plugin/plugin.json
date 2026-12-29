@@ -1,8 +1,7 @@
 {
   "name": "gptim",
-  "displayName": "GPTim",
-  "version": "1.0.1",
-  "description": "ServiceNow GPTim (SN-GPTim): coding standards skill plus hosted ServiceNow handbook and Server Application Programming Interface (API) search tools.",
+  "version": "1.0.2",
+  "description": "ServiceNow development expert (SN-GPTim): coding standards skill plus hosted ServiceNow handbook and Server API search tools.",
   "author": {
     "name": "Tim Woodruff"
   },
