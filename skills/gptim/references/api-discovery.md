@@ -1,12 +1,12 @@
 # Resolve ServiceNow API questions
 
-Use this reference when corpus search leaves an application programming interface (API) question unresolved, or when the user wants to inspect a server object or link to instance records.
+Use this reference when corpus search leaves an API question unresolved, or when the user wants to inspect a server object or link to instance records.
 
 ## Use live documentation
 
 Use the `api_name`, `method_name`, and `scope` arguments of `search_api_docs` for a specific class, method, or application scope. If the outcome is `no_relevant_source`, search the official ServiceNow documentation for the exact class or method when the answer still needs it. Open the matching page, check its signature and scope, and cite the page that supports the answer. An `inventory_only` result means the corpus entry omits method signatures, so verify methods against official documentation before using them.
 
-Read the surrounding heading when interpreting feature tables. For example, the JavaScript engine feature table distinguishes support for an object method from support for calling that method on a primitive value. Keep syntax preferences separate from API checks: server code defaults to ECMAScript 5 (ES5) with stated exceptions, and client code uses modern JavaScript.
+Read the surrounding heading when interpreting feature tables. For example, the JavaScript engine feature table distinguishes support for an object method from support for calling that method on a primitive value. Keep syntax preferences separate from API checks: server code defaults to ES5 with stated exceptions, and client code uses modern JavaScript.
 
 ## Inspect server objects
 
